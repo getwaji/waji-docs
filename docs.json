@@ -1,0 +1,73 @@
+{
+  "$schema": "https://jamdesk.com/docs.json",
+  "name": "Waji Docs",
+  "description": "Documentation for Waji Docs",
+  "theme": "jam",
+  "colors": {
+    "primary": "#6366F1",
+    "light": "#818CF8",
+    "dark": "#4F46E5"
+  },
+  "navbar": {
+    "primary": {
+      "type": "button",
+      "label": "Get Started",
+      "href": "/introduction"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Docs",
+        "icon": "book-open",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "sample-doc"
+            ]
+          },
+          {
+            "group": "Sessions",
+            "pages": [
+              "sessions/general-session-tips",
+              {
+                "group": "Waji phases",
+                "pages": [
+                  "sessions/waji-phases/externalization",
+                  "sessions/waji-phases/deactivation",
+                  "sessions/waji-phases/reorientation"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Writing Content",
+            "pages": [
+              "writing/pages",
+              "writing/components",
+              "writing/code-blocks"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Components",
+        "icon": "puzzle-piece",
+        "groups": [
+          {
+            "group": "Components",
+            "pages": [
+              "components/cards",
+              "components/callouts",
+              "components/tabs-and-accordions",
+              "components/steps"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
